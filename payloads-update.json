@@ -1,0 +1,18 @@
+{
+  "name": "My PS5 Payloads",
+  "payloads": [
+    {
+      "id": "kstuff-ng",
+      "name": "kstuff-ng",
+      "filename": "kstuff-ng.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
+      "source": "https://github.com/echostretch/kstuff-ng",
+      "author": "echostretch",
+      "description": "",
+      "version": "v1.02",
+      "category": "System & Jailbreak",
+      "checksum": "8c98e80dd2d8f36aadec31cfffc6cd11ca461e8fe5d12c14c4fc8d352d881b3c",
+      "last_update": "2026-12-02T08:31:12+08:00"
+    }
+  ]
+}
