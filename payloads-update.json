@@ -21,6 +21,14 @@
 	  "filename": "lpz_framegen.elf",
 	  "version": "v1.3.1",
 	  "url": "https://github.com/Lilpez/LPZ-Framegen/releases/latest/download/lpz_framegen.elf"
+	},
+	{
+	  "id": "vi-patch",
+	  "name": "vi-patch",
+	  "description": "Fixes for GTA VI",
+	  "filename": "vi-patch.elf",
+	  "version": "v1.9.1",
+	  "url": "https://github.com/ZiZc3/VI-Patch/releases/latest/download/vi-patch.elf"
 	}
   ]
 }
